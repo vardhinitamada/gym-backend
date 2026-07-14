@@ -14,7 +14,7 @@ app.use((req, res, next) => {
 
 const connectToDB = async () => {
     try {
-        await mongoose.connect("mongodb://localhost:27017/gymDirectoryDB");
+        await mongoose.connect("mongodb+srv://hvardhini53:smily13@cluster0.cxllw0w.mongodb.net/gymDirectoryDB?appName=Cluster0");
         console.log("Database connected...");
     } catch (error) {
         console.log("Database not connected...", error);
